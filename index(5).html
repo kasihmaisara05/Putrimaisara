@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kasih Maisara ♡</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Trebuchet MS',sans-serif;background:#fff8f6;color:#654b52;text-align:center}
+.page{display:none;min-height:100vh;padding:35px 22px;align-items:center;justify-content:center;flex-direction:column;animation:appear .7s ease}
+.page.active{display:flex}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.card{width:100%;max-width:460px;background:#fff;padding:28px 22px;border-radius:25px;box-shadow:0 8px 30px #d8b9bd35}
+h1{font-size:29px;color:#a66d7d}
+p{line-height:1.9;font-size:15px}
+button{border:0;background:#c58b9a;color:#fff;padding:13px 25px;border-radius:30px;font-size:14px;margin-top:20px;cursor:pointer;font-weight:bold}
+button:active{transform:scale(.96)}
+.small{color:#ad9299;font-size:12px}
+.letter{text-align:left;white-space:pre-wrap;line-height:2;font-size:14px}
+.sparkle{color:#d49aaa;font-size:19px;margin:10px}
+#kiss{font-size:55px;animation:kiss 1s infinite alternate}
+@keyframes kiss{from{transform:scale(.9)}to{transform:scale(1.15)}}
+</style>
+</head>
+<body>
+
+<section class="page active" id="page1">
+  <div class="card">
+    <div class="sparkle">✧ ♡ ✧</div>
+    <h1>Haluuu baby!</h1>
+    <p>I have something special to show you. Don't forget to click, oceyy? Hehe 🤍</p>
+    <button onclick="goTo('page2')">Open here ♡</button>
+  </div>
+</section>
+
+<section class="page" id="page2">
+  <div class="card">
+    <div class="sparkle">♡ ✧ ♡</div>
+    <h1>Welcome to our little world hehe ♡</h1>
+    <p>Baby, dekat sini sayang ada sediakan beberapa benda khas untuk baby. Jangan lupa explore semuanya tauu, hehe 🤍</p>
+    <button onclick="goTo('page3')">Let's explore ♡</button>
+  </div>
+</section>
+
+<section class="page" id="page3">
+  <div class="card">
+    <div class="sparkle">✧</div>
+    <h1>A little surprise for you</h1>
+    <p class="small">Something special is waiting...</p>
+    <button onclick="goTo('page4')">🔒 Secret for you</button>
+  </div>
+</section>
+
+<section class="page" id="page4">
+  <div class="card">
+    <div class="sparkle">💌</div>
+    <h1>A Letter For You</h1>
+    <div class="letter">Babyy tahun ni betul ii menjadi salah satu tahun yang bermakna untuk sayangg tauu sebab sayang ada babyy dalam perjalanan hidup sayang hihi kehadiran baby buat banyak perkara jadi lebih indah dan setiap kenangan yang kita cipta akan sentiasa ada tempat tersendiri dalam hati sayangg. Sayang harap kita masih ada banyak masa untuk mencipta kenangan baru , berkongi cerita dan melihat satu sama lain mencapai impian masing ii macehh sebab always ada dengan sayang time hari ii sayang tak baik dan macehh untuk segala perkara kecil yang mungkin baby sendiri tak sedar betapa bermaknanya semua tu bagi sayangg. Sayangg jugakk berharapp hubungann kita bukann sekadarr membuatkan kita saling menyayangi tapi menjadi sebab untuk kita sama ii memperbaiki diri dan mendekatkan diri kepadaa Allahh sayang nak kita sentiasa ingat bahawa sebaik ii nyaa tempat bergantung ialah Allahh hehe. Sayang selalu doakan semoga satu hari nantii Allah izinkan segala impian kita menjadi kenyataan kalau ada rezeki sayang nak tengok kita sampai ke fasa yang lebih jauh untuk membina kehidupan bersama dan melalui lebih banyak tahun baru sebagai pasangan. Sayang tahu perjalanan kita selepas ni mungkin tak selalu mudah tapi sayang harap kita dapat menghadapi setiap kesusahan dengan saling memahami dan menguatkan satu sama lain. AND BABYYYY THANKYOUUU FOR BEING PART OF MY LIFE. Sayang harap tahun yang baru ni membawa lebih banyak kebahagiaan untuk baby untuk sayang dan untuk hubungann kitaaa i love youuuuu EMMMMUUUUAHHHHHHHH MUUUUUUUAHHHHHHHHH MUUUUUUAHHHHHHH MUUUUAHHHHH MUUUUAAHHHHHH 😘💋💋💋</div>
+    <button onclick="goTo('page6')">Next surprise ♡</button>
+  </div>
+</section>
+
+<section class="page" id="page6">
+  <div class="card">
+    <div class="sparkle">♡ ✧ ♡</div>
+    <h1>Before You Go…</h1>
+    <p class="letter">Dan berakhirkla perjalanan kecil kita kat sini babyy hehe sayang harap baby suka setiap kejutan kecil yang sayang sediakan untuk babyy mungkin website ni hanyala sesuatu yang sederhana tapi setiap halaman di dalamnyaa dibuatt dengan penuhh kasihh sayangg dan dipenuhi perkaraa yang sayang nakk baby tengokk hehe. Macehhh sebab menjadi sebahagian daripada tahun 2026 dan mencipta banyak kenangan bersama sayang, sayang harap ni bukanlaa penghujung cerita kita tetapi permulaan kepada lebih banyak bab yang indah hehe. Jumpa lagi dalam pengembaraan kecil kita yang seterusnya tauu babyy sayang cintaakannn babyyyyy EMMMMUUUUUAHHHHHHHH MUUUUUAAAAHHHHHHHHH MUUUUUUAHHHHHHHH 💋💋</p>
+    <button onclick="lastKiss()">One Last Kiss 💋</button>
+  </div>
+</section>
+
+<section class="page" id="page7">
+  <div class="card">
+    <div id="kiss">💋</div>
+    <h1>I love you, baby!</h1>
+    <p>EMMMUUAAHHH 🤍</p>
+    <div class="sparkle">✧ ♡ ✧</div>
+    <p class="small">The end of our little surprise.</p>
+  </div>
+</section>
+
+<script>
+function goTo(id){
+  document.querySelectorAll('.page').forEach(page=>page.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo(0,0);
+}
+function lastKiss(){goTo('page7')}
+</script>
+</body>
+</html>
